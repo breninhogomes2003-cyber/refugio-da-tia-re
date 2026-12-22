@@ -1,0 +1,6 @@
+{
+  "name": "Refúgio da Tia Rê",
+  "description": "Resgatando, tratando e encontrando famílias desde 2011 em Suzano, SP. Doe via Pix na hora e acompanhe cada real com transparência total.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
